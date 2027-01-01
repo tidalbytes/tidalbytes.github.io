@@ -18,7 +18,7 @@ An offline-first personal productivity and life-management app for Android, buil
 
 For app support, feedback, or inquiries:
 * **Email:** [tidalbytes.app@gmail.com](mailto:tidalbytes.app@gmail.com)
-* **GitHub:** [github.com/tidal-bytes](https://github.com/tidal-bytes)
+* **GitHub:** [github.com/tidal-bytes](https://github.com/tidalbytes)
 
 ---
 
